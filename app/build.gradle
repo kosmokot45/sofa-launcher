@@ -1,0 +1,17 @@
+plugins {
+    id 'com.android.application' version '9.1.0'
+}
+
+android {
+    namespace 'local.sofa.home'
+    compileSdk {
+        version = release(36) { minorApiLevel = 1 }
+    }
+    defaultConfig {
+        applicationId 'local.sofa.home'
+        minSdk 28
+        targetSdk 28
+        versionCode 2
+        versionName '2.0'
+    }
+}
